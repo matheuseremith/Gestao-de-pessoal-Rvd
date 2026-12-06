@@ -1,0 +1,41 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796332051390,
+      "tag": "0000_rvd_team_schedule_and_access",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796332097711,
+      "tag": "0001_atomic_schedule_edits",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796341793956,
+      "tag": "0002_schedule_event_coverage",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1796342567222,
+      "tag": "0003_add_events_to_existing_draft",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1796571376917,
+      "tag": "0004_add_entry_operational_details",
+      "breakpoints": true
+    }
+  ]
+}

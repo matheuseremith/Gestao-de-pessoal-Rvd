@@ -1,0 +1,25 @@
+# RVD — tarefas
+
+- [x] Painel com indicadores calculados a partir dos lançamentos.
+- [x] Cadastro e escala de dezembro importados; edição e impressão em quatro páginas.
+- [x] Lançamentos de RH e gás com conferência do gerente.
+- [x] Acesso protegido e autorização da assistente pelo gerente.
+- [x] Autorizar matheus.carvalho@grupodecio.com.br como gerente após confirmação do cadastro.
+- [x] Criação mensal como rascunho com alertas de regras; revisão humana de cobertura e feriados.
+- [x] Verificação dos cálculos, persistência, acesso de assistente, edição e impressão.
+- [x] Mostrar os totais de pessoas ativas nos regimes 5x2 e 12x36.
+- [x] Colorir trabalho, folga e ocorrências na escala e na impressão.
+- [x] Confirmar e testar as quatro páginas de impressão por setor.
+- [x] Substituir dezembro pela escala definitiva da planilha ESCALA_DEZEMBRO_2026_ATUAL.xlsx.
+- [x] Criar rascunhos com eventos e acrescentar eventos a rascunhos existentes, com mínimo por setor e pessoas obrigatórias.
+- [x] Aplicar cinco dias trabalhados seguidos no máximo, duas folgas na semana de domingo a sábado e proibição de folgas consecutivas no 5x2.
+- [x] Testar as regras e verificar a importação e a criação de um rascunho com evento.
+- [x] Usar o nome completo cadastrado na impressão e manter Matheus Eremith fora dela.
+- [x] Retirar Simaria do quadro ativo sem apagar seu histórico.
+- [x] Mostrar AT em azul para atestado justificado e FA em vermelho para falta.
+- [ ] Completar os sobrenomes dos demais colaboradores; aguardando lista ou planilha com esses nomes da unidade Rio Verde.
+- [ ] Pedido de demissão em cinza na escala e fora da contagem de cobertura a partir da data lançada.
+- [ ] Registrar quantidade de gás em kg junto do valor.
+- [ ] Registrar horas e desfecho da declaração.
+- [ ] Calcular término e retorno do atestado automaticamente.
+- [ ] Testar as novas regras e o fluxo de lançamento até a escala e o relatório.
